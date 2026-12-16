@@ -12,5 +12,6 @@
     display: flex;
     gap: 64px;
     margin: 32px;
+    padding-bottom: 16px;
     overflow-x: auto;
 }
